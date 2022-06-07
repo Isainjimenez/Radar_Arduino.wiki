@@ -1,5 +1,5 @@
-import processing.serial.*; // Importa la biblioteca para la comunicación serie# 
-import java.awt.event.KeyEvent; // Importa la biblioteca para leer los datos del puerto serie#
+import processing.serial.*; // Importa la biblioteca para la comunicación serie
+import java.awt.event.KeyEvent; // Importa la biblioteca para leer los datos del puerto serie
 import java.io.IOException;
 Serial myPort; // define Object Serial
 // defubes variables
